@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { cn } from '@/lib/utils';
+import ManualDownloadButtons from '@/components/manual/ManualDownloadButtons';
 
 // ─── Manual content ────────────────────────────────────────────────────────────
 
@@ -885,6 +886,9 @@ export default function UserManual() {
               onChange={e => setSearch(e.target.value)}
               className="pl-8 h-8 text-xs"
             />
+          </div>
+          <div className="mt-2">
+            <ManualDownloadButtons sections={SECTIONS} title="Campaign App User Manual" />
           </div>
         </div>
         <nav className="flex-1 overflow-y-auto py-2">
